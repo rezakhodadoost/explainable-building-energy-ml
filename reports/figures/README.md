@@ -2,6 +2,10 @@
 
 All recorded research figures for the BDG2 study are gathered here. Existing figure bytes were preserved; no metrics or images were recomputed.
 
+## Data quality and exploratory analysis
+
+- [Electricity consumption distribution (positive finite sample)](qa/fig_electricity_distribution.png)
+
 ## Main comparisons
 
 - [Validation model comparison](validation_model_comparison.svg)
