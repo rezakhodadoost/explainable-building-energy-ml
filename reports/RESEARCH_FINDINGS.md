@@ -79,7 +79,7 @@ The per-protocol [temporal](temporal/subgroup_metrics.csv), [building](building/
 
 Among temporal building-use groups with at least 10 buildings, healthcare has Macro-MAE 78.30 kWh (26 buildings), versus parking 14.86 kWh (23). Among building-disjoint groups, education has Macro-MAE 135.68 kWh (93 buildings), while lodging/residential has 34.63 kWh (24). Raw kWh errors are partly confounded by floor area and consumption scale; rankings do not imply a causal effect of building use.
 
-![Building-disjoint performance by use](building/test_by_use_category.svg)
+![Building-disjoint performance by use](figures/building/test_by_use_category.svg)
 
 Site subgroup figures describe performance at sites within the two main protocols. A separate site-disjoint test is provided above; they must not be conflated.
 
@@ -93,17 +93,17 @@ Tree SHAP was calculated on 384 reproducibly sampled held-out rows for each froz
 | Air temperature | 9.62 | 6.30 |
 | Hour cosine | 7.71 | 9.98 |
 
-![Temporal SHAP](temporal/shap_importance.svg)
+![Temporal SHAP](figures/temporal/shap_importance.svg)
 
-![Building SHAP](building/shap_importance.svg)
+![Building SHAP](figures/building/shap_importance.svg)
 
 Floor area is the dominant attribution in both samples, followed by building use. This is unsurprising for absolute whole-building kWh; it may reflect scale and partly identify buildings in the temporal task. SHAP provides model associations rather than causal effects, and mean-absolute magnitudes depend on the sampled population and model.
 
 Partial dependence is evaluated over development-data 5th–95th percentile feature grids on up to 1,200 held-out covariate rows. The plots use the clipped output. The shaded range is the interquartile range of predictions, not a confidence interval. Marginal variation can construct combinations of correlated covariates that are uncommon in the real data; physical interpretations require care.
 
-![Temporal partial dependence](temporal/partial_dependence.svg)
+![Temporal partial dependence](figures/temporal/partial_dependence.svg)
 
-![Building partial dependence](building/partial_dependence.svg)
+![Building partial dependence](figures/building/partial_dependence.svg)
 
 ## 7. Limitations and conclusion
 - Fixed, reproducible samples provide substantial evidence but not exhaustive tests on every eligible reading; the 2% development sampling can reduce rare-event coverage.

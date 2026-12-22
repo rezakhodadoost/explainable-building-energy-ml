@@ -24,7 +24,7 @@ frozen primary results.
 
 Macro-MAE decreased approximately 4.6%.
 
-![Validation comparison](Intensity_Validation_Comparison.png)
+![Validation comparison](../figures/intensity_exploratory/Intensity_Validation_Comparison.png)
 
 ## Retrospective building-disjoint test (394,954 rows; 238 buildings)
 
@@ -40,7 +40,7 @@ bootstrap differences (normalized minus comparator) were -5.03 kWh
 (-9.30 to +0.55) versus the direct linear baseline. Both intervals include zero,
 so the point improvement is promising but superiority is not established.
 
-![Retrospective test comparison](Intensity_Test_Comparison.svg)
+![Retrospective test comparison](../figures/intensity_exploratory/Intensity_Test_Comparison.svg)
 
 **Important:** this is a building-disjoint holdout, but its aggregate outcomes
 were already inspected during the primary experiments before the additional

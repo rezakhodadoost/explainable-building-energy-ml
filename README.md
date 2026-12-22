@@ -64,8 +64,9 @@ Run the final scripts from the repository root. They write generated files to ig
 | Source QA & data sensitivity | [reports/qa](reports/qa/) |
 | Model selection, test metrics and all subgroup diagnostics | [temporal](reports/temporal/) · [building](reports/building/) · [site](reports/site/) |
 | SHAP global and subgroup values, example contributions, PDP data | [temporal explainability](reports/temporal/) · [building explainability](reports/building/) |
-| Figures for the manuscript | [reports/figures](reports/figures/) and per-protocol folders |
-| Full validation/test tables and bootstrap CI | [reports](reports/) |
+| All manuscript figures in one place | [Figure gallery](reports/figures/README.md) |
+| Full validation/test tables and bootstrap CI | [Research outputs index](reports/README.md) |
+| Supplementary area-normalized target | [Exploratory results](reports/intensity_exploratory/README.md) |
 
 The earlier phase 1–5 scripts and notebook remain available for reproducing the original exploratory/pilot workflow. Results from the final run must not be conflated with the pilot validation metrics.
 
