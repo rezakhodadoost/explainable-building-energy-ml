@@ -5,6 +5,7 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 ## Data quality and exploratory analysis
 
 - [Electricity consumption distribution (positive finite sample)](qa/fig_electricity_distribution.png)
+- [Building counts by primary use (metadata, all 1,636 buildings)](qa/fig_building_use.png)
 
 ## Main comparisons
 
