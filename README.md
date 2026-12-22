@@ -41,3 +41,7 @@ Raw values are not edited. Zero and negative readings are flagged, not automatic
 6. Prepare reproducible figures, tables, and evidence for the manuscript.
 
 Model scores and findings remain pending until evaluation on verified real data.
+
+## Offline tests
+
+Run `python -m unittest discover -s tests -v`. These tests exercise integrity checks and QA with synthetic fixtures, not real-world research observations.
