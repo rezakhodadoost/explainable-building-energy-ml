@@ -1,0 +1,29 @@
+{
+  "source_verified": true,
+  "source_buildings": 1578,
+  "source_hours": 17544,
+  "potential_cells": 27684432,
+  "observed_finite": 26372337,
+  "eligible_nonnegative": 26372337,
+  "zero_hours": 1159758,
+  "long_zero_24h_hours": 1024246,
+  "training_validation_permille": 20,
+  "test_permille": 100,
+  "pilot_rows": 527799,
+  "sample_rows": 1745322,
+  "pilot_temporal": {
+    "test": 265346,
+    "train": 218730,
+    "validation": 43723
+  },
+  "pilot_building": {
+    "train": 368850,
+    "test": 79533,
+    "validation": 79416
+  },
+  "test_rows": {
+    "temporal": 1325762,
+    "building": 394954
+  },
+  "weather_match_pct": 99.6743867320758
+}

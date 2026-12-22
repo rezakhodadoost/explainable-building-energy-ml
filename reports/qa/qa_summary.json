@@ -1,0 +1,32 @@
+{
+  "source_verified": true,
+  "metadata_rows": 1636,
+  "unique_buildings": 1636,
+  "duplicate_building_ids": 0,
+  "missing_building_ids": 0,
+  "sites": 19,
+  "invalid_or_missing_area": 0,
+  "weather_rows": 331166,
+  "weather_invalid_timestamp": 0,
+  "weather_duplicate_site_timestamp": 0,
+  "meters": {
+    "electricity": {
+      "timestamps": 17544,
+      "buildings": 1578,
+      "start": "2016-01-01 00:00:00",
+      "end": "2017-12-31 23:00:00",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "non_hourly_steps": 0,
+      "unmatched_building_ids": [],
+      "grid_cells": 27684432,
+      "missing": 1312095,
+      "invalid_numeric": 0,
+      "infinite": 0,
+      "zero": 1159758,
+      "negative": 0,
+      "observed_finite": 26372337
+    }
+  },
+  "electricity_histogram_positive_sample": 182328
+}

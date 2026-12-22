@@ -1,0 +1,2 @@
+rows,buildings,Macro_MAE,MAE,RMSE,R2,WAPE,MAPE_positive,MAPE_coverage_pct,bias_kwh,median_absolute_error,negative_predictions_before_clipping,fit_predict_seconds,experiment,model,protocol,train_rows
+75857,231,130.52554569616646,130.1746424927324,313.1071068853511,0.31754333243057276,64.68581760104206,164.33009573190373,95.20545236431707,-30.577803881314072,60.80566163892263,4542,1.117978203000007,selected,lr,site,451942

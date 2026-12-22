@@ -1,0 +1,9 @@
+{
+  "protocol": "temporal",
+  "model": "rf",
+  "n_shap": 384,
+  "max_additivity_error_kwh": 4.615685611497611e-11,
+  "raw_predictions_explained": true,
+  "negative_raw_predictions": 0,
+  "warning": "SHAP describes model associations before the nonnegative output clipping; not causal effects."
+}

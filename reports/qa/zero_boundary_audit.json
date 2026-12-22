@@ -1,0 +1,8 @@
+{
+  "cutoff": "2017-01-01 00:00:00",
+  "threshold_hours": 24,
+  "sampled_flagged_candidates": 10,
+  "sampled_development_rows_affected": 0,
+  "pass": true,
+  "interpretation": "Temporal sensitivity flags do not change when test hours are excluded"
+}

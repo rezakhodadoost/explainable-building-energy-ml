@@ -1,0 +1,11 @@
+field,dtype,missing,missing_pct,unique_nonnull
+timestamp,object,0,0.0,17544
+site_id,object,0,0.0,19
+airTemperature,float64,128,0.038651310822970956,646
+cloudCoverage,float64,170987,51.6318100288073,10
+dewTemperature,float64,328,0.09904398398386308,553
+precipDepth1HR,float64,133186,40.21729283803289,167
+precipDepth6HR,float64,313004,94.51574135025939,168
+seaLvlPressure,float64,21624,6.5296558221556555,756
+windDirection,float64,13005,3.92703357228701,59
+windSpeed,float64,574,0.1733269719717604,73

@@ -1,0 +1,32 @@
+{
+  "train": [
+    "Rat",
+    "Lamb",
+    "Swan",
+    "Gator",
+    "Panther",
+    "Moose",
+    "Fox",
+    "Wolf",
+    "Cockatoo",
+    "Bear",
+    "Robin",
+    "Eagle",
+    "Mouse"
+  ],
+  "validation": [
+    "Bull",
+    "Crow",
+    "Shrew"
+  ],
+  "test": [
+    "Bobcat",
+    "Peacock",
+    "Hog"
+  ],
+  "sampling_permille": 20,
+  "status": "exploratory supplementary holdout",
+  "train_rows": 404314,
+  "validation_rows": 47628,
+  "test_rows": 75857
+}

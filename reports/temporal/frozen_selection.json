@@ -1,0 +1,16 @@
+{
+  "protocol": "temporal",
+  "model": "rf",
+  "parameters": {
+    "max_depth": 16,
+    "max_features": 1.0,
+    "min_samples_leaf": 10,
+    "n_estimators": 80
+  },
+  "criterion": "lowest validation Macro-MAE, tie-break RMSE",
+  "validation_macro_mae": 36.38170806196204,
+  "test_rows": 1325762,
+  "quick_smoke_test": false,
+  "train_rows": 218730,
+  "validation_rows": 43723
+}

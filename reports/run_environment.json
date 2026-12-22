@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "27.0.0",
+    "joblib": "1.5.3",
+    "xgboost": "3.5.0",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "shap": "0.54.1"
+  },
+  "sample_sha256": "6d2584d0d4e5518370b04cc65bfbca9b86432a1bba7cf5e560fbc66690d1a990",
+  "seed": 42,
+  "sample_hash": "pandas.util.hash_pandas_object modulo 1000",
+  "test_used_for_model_selection": false,
+  "notes": "Pilot row counts may vary by pandas version/string hashing; this run records exact software and sample checksum."
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "building",
+  "model": "catboost",
+  "parameters": {
+    "depth": 8,
+    "iterations": 300,
+    "learning_rate": 0.05
+  },
+  "criterion": "lowest validation Macro-MAE, tie-break RMSE",
+  "validation_macro_mae": 94.49409860208908,
+  "test_rows": 394954,
+  "quick_smoke_test": false,
+  "train_rows": 368850,
+  "validation_rows": 79416
+}

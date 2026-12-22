@@ -1,0 +1,18 @@
+use,buildings
+Education,617
+Office,307
+Entertainment/public assembly,204
+Lodging/residential,168
+Public services,166
+Other,29
+Healthcare,29
+Parking,24
+Missing,21
+Warehouse/storage,15
+Manufacturing/industrial,13
+Retail,12
+Services,11
+Technology/science,7
+Food sales and service,6
+Utility,4
+Religious worship,3

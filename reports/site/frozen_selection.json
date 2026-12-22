@@ -1,0 +1,5 @@
+{
+  "model": "lr",
+  "parameters": {},
+  "criterion": "lowest validation Macro-MAE, tie-break RMSE"
+}

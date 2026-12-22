@@ -1,0 +1,9 @@
+{
+  "protocol": "building",
+  "model": "catboost",
+  "n_shap": 384,
+  "max_additivity_error_kwh": 1.8189894035458565e-12,
+  "raw_predictions_explained": true,
+  "negative_raw_predictions": 5,
+  "warning": "SHAP describes model associations before the nonnegative output clipping; not causal effects."
+}
