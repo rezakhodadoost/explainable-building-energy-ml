@@ -1,6 +1,6 @@
 # Visual output gallery
 
-All recorded research figures for the BDG2 study are gathered here. Existing figure bytes were preserved; no metrics or images were recomputed.
+All recorded research figures for the BDG2 study are gathered here. Existing figures are preserved; the six-panel final-run comparison was generated from archived validation metrics without retraining or changing any results.
 
 ## Data quality and exploratory analysis
 
@@ -9,7 +9,9 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 
 ## Main comparisons
 
-- [Validation model comparison](validation_model_comparison.svg)
+- [Validation model comparison (Macro-MAE)](validation_model_comparison.svg)
+- [Final-run comparison of all six metrics (PNG)](final_model_metrics_comparison.png) · [SVG](final_model_metrics_comparison.svg) · [reproduction script](../../plot_final_validation_metrics.py)
+- [Original pilot comparison of all six metrics](pilot/all_models_metric_comparison.png) · [pilot plotting code](../../phase5_compare_models.py). This image is the earlier pilot, not the final-run metrics. Use the final-run chart for the final report.
 - [Independent test metrics and bootstrap intervals](independent_test_metrics.svg)
 
 ## Temporal evaluation (Random Forest)
