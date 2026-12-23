@@ -25,6 +25,11 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 - [Final-run comparison of all six metrics (PNG)](final_model_metrics_comparison.png) · [SVG](final_model_metrics_comparison.svg) · [reproduction script](../../plot_final_validation_metrics.py)
 - [Independent test metrics and bootstrap intervals](independent_test_metrics.svg)
 
+## SHAP interpretation audit
+
+- [Actual minimum floor-area SHAP contributions for both selected models](shap_audit/shap_area_contribution_examples.png) · [numeric examples](shap_audit/shap_area_contribution_examples.csv) · [plot code](../../plot_shap_audit_examples.py)
+- The −250 tick on the CatBoost beeswarm is an axis label, not a floor-area observation. Within the 384 explanation samples, minimum area attribution is −156.84 kWh for CatBoost and −147.10 kWh for RF. Attributions sum with the SHAP baseline to the raw model prediction; they are not physical energy savings or causal effects.
+
 ## Temporal evaluation (Random Forest)
 
 | Visualization | File |
