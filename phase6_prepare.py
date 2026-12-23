@@ -65,7 +65,10 @@ def prepare(root, out, test_permille=100):
     mapping = {**dict.fromkeys(shuffled[:ntrain], "train"),
                **dict.fromkeys(shuffled[ntrain:ntrain+nval], "validation"),
                **dict.fromkeys(shuffled[ntrain+nval:], "test")}
-    ts = wide.timestamp
+    # Explicit resolution: pandas hashes native timestamp integers, and ns/us
+    # gives different 2% samples despite identical wall-clock timestamps.
+    # The archived final experiment used nanoseconds.
+    ts = wide.timestamp.astype("datetime64[ns]")
     temporal = np.select([ts < pd.Timestamp("2016-11-01"),
                           ts < pd.Timestamp("2017-01-01")],
                          ["train", "validation"], default="test")

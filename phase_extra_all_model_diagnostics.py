@@ -49,7 +49,7 @@ def select_validation(data, protocol, reports):
     return tr, va, selected
 
 
-def chart(va, prediction, score, protocol, name, candidate, out):
+def chart(va, prediction, score, protocol, name, candidate, out, *, pilot_raw=False):
     color = COLOR[protocol]
     frame = va[["timestamp", "building_id", TARGET]].copy()
     frame["prediction"] = prediction
@@ -57,13 +57,17 @@ def chart(va, prediction, score, protocol, name, candidate, out):
     sample = frame.sample(n=min(15000, len(frame)), random_state=SEED)
     fig, axes = plt.subplots(2, 2, figsize=(12, 8))
     # Agreement: both axes transformed identically; all points in sample.
-    x = np.log10(1 + sample[TARGET].to_numpy())
-    y = np.log10(1 + sample.prediction.to_numpy())
+    transform = (lambda v: np.sign(v)*np.log10(1+np.abs(v))) if pilot_raw else (lambda v: np.log10(1+v))
+    x = transform(sample[TARGET].to_numpy())
+    y = transform(sample.prediction.to_numpy())
     ax = axes[0,0]
     h = ax.hexbin(x, y, gridsize=42, bins="log", cmap="viridis", mincnt=1)
     limit = max(x.max(), y.max())
-    ax.plot([0,limit],[0,limit],"--",color="#ac4a39",linewidth=1)
-    ax.set(xlabel="log10(1 + observed hourly kWh)",ylabel="log10(1 + predicted hourly kWh)",
+    lower = min(0,x.min(),y.min()) if pilot_raw else 0
+    ax.plot([lower,limit],[lower,limit],"--",color="#ac4a39",linewidth=1)
+    xlabel = "Observed hourly signed log10(1 + |kWh|)" if pilot_raw else "log10(1 + observed hourly kWh)"
+    ylabel = "Predicted hourly signed log10(1 + |kWh|)" if pilot_raw else "log10(1 + predicted hourly kWh)"
+    ax.set(xlabel=xlabel,ylabel=ylabel,
            title="(a) Observed vs. predicted (sample)")
     fig.colorbar(h,ax=ax,label="Counts (log scale)")
     # Residuals: sign retained with transformed axes for wide dynamic range.
@@ -91,7 +95,8 @@ def chart(va, prediction, score, protocol, name, candidate, out):
     ax.set(xlabel="Date (sampled hours)",ylabel="Hourly kWh",
            title=f"(d) Most-sampled validation building: {building}")
     ax.tick_params(axis="x",labelrotation=20)
-    fig.suptitle(f"{LABELS[name]}  |  {protocol.title()} validation  |  candidate {candidate}\n"
+    version = "Windows sample / Linux refit (raw predictions)" if pilot_raw else f"candidate {candidate}"
+    fig.suptitle(f"{LABELS[name]}  |  {protocol.title()} validation  |  {version}\n"
                  f"Macro-MAE={score['Macro_MAE']:.2f} kWh  •  MAE={score['MAE']:.2f} kWh  •  "
                  f"RMSE={score['RMSE']:.2f} kWh  •  R²={score['R2']:.3f}",fontsize=15)
     fig.tight_layout(rect=[0,0,1,.91])

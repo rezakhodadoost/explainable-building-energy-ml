@@ -4,6 +4,10 @@
 
 A reproducible study of the Building Data Genome Project 2 (BDG2) with validation-only model selection, independent test evaluation, model explanations and building-level uncertainty intervals.
 
+## Which comparison should I use?
+
+**Do not mix the original phase-5 Windows pilot with the final run.** The original chart and its console metrics are [preserved here](reports/pilot/README.md); the [original six-panel image](reports/figures/pilot/all_models_metric_comparison.png) and exact [replot](reports/figures/pilot/windows_original_metrics_replotted.png) describe the pilot. The [final validation comparison](reports/figures/final_model_metrics_comparison.png) describes the final-run selection. The audit identified the timestamp hash unit (microseconds vs nanoseconds), output clipping and different configurations as the sources of non-comparability. The code now fixes the sampling resolution explicitly. [Full audit](reports/pilot/README.md) · [47 reproduced final test checks](reports/test_reproduction_audit.csv).
+
 ## Results (real BDG2 data)
 
 | Independent protocol | Validation-selected model | Test readings | Macro-MAE (kWh) | MAE (kWh) | RMSE (kWh) | R² |
@@ -42,7 +46,7 @@ python phase9_site_holdout.py
 python -m unittest discover -s tests -v
 ```
 
-If the verified files already exist in `bdg2/data/...`, run `python phase1.py --audit-only` instead of downloading again. Earlier audit scripts (`phase2_quality.py`, `phase2_sensitivity.py`, `phase2_weather.py`, `phase2_outliers.py`, `phase2_integration_check.py`) reproduce the additional QA tables. The direct sampler avoids the large intermediate tables used in the original pilot phases. The sampling rule follows the original 2% design; the exact Windows pilot sample can differ across library versions. The committed [environment](reports/run_environment.json) and [sampling manifest](reports/sample_manifest.json) specify this run. Use the same package versions for comparison; timings and serialized parquet hashes can vary across platforms.
+If the verified files already exist in `bdg2/data/...`, run `python phase1.py --audit-only` instead of downloading again. Earlier audit scripts (`phase2_quality.py`, `phase2_sensitivity.py`, `phase2_weather.py`, `phase2_outliers.py`, `phase2_integration_check.py`) reproduce the additional QA tables. The direct sampler avoids the large intermediate tables used in the original pilot phases. The sampling rule follows the original 2% design; the original Windows sample used a microsecond timestamp hash; the final sample uses explicit nanoseconds. Both are now reproducible by the respective sampler options; exact model refits can still vary across library versions/platforms. The committed [environment](reports/run_environment.json) and [sampling manifest](reports/sample_manifest.json) specify this run. Use the same package versions for comparison; timings and serialized parquet hashes can vary across platforms.
 
 Run the final scripts from the repository root. They write generated files to ignored `results/final/`. The `reports/` directory is the preserved evidence snapshot from this actual run, including PNG/PDF-generation code and vector figures.
 
@@ -74,3 +78,4 @@ The earlier phase 1–5 scripts and notebook remain available for reproducing th
 ## Limitations
 
 This is a research analysis, not a peer-reviewed paper or production energy model. The two years and 19 sites limit extrapolation. Site-level uncertainty is not captured by resampling buildings alone. Very small positive readings make conventional MAPE unstable. Missingness, zero runs and outliers may reflect real behavior or meter issues. Model fit is not evidence of causality. Additional external validation and author review are required before journal submission.
+

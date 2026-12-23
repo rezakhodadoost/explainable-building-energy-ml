@@ -1,6 +1,11 @@
-﻿from pathlib import Path
+from pathlib import Path
+import argparse
 import pandas as pd
 import numpy as np
+
+parser = argparse.ArgumentParser(description="Reproduce pilot sampling with explicit timestamp hash resolution.")
+parser.add_argument("--timestamp-hash-unit", choices=["ns", "us"], default="us", help="us reproduces original Windows row counts; ns reproduces the final-run development sampling design")
+args = parser.parse_args()
 
 source = Path("results/featured_bdg2")
 
@@ -26,10 +31,9 @@ for file in sorted(source.rglob("*.parquet")):
     valid = np.isfinite(df.electricity_kwh)
     df = df.loc[valid & (df.electricity_kwh >= 0)].copy()
 
-    hashes = pd.util.hash_pandas_object(
-        df[["building_id", "timestamp"]],
-        index=False
-    )
+    keys = df[["building_id", "timestamp"]].copy()
+    keys["timestamp"] = pd.to_datetime(keys.timestamp).astype(f"datetime64[{args.timestamp_hash_unit}]")
+    hashes = pd.util.hash_pandas_object(keys, index=False)
 
     df = df.loc[(hashes % 1000) < 20].copy()
 

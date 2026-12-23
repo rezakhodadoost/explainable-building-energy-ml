@@ -13,11 +13,16 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 - [Reproduced metric tables and matching checks](../validation_diagnostics/README.md)
 - [Reproduction and diagnostic plotting script](../../phase_extra_all_model_diagnostics.py)
 
-## Main comparisons
+## Original Windows pilot (phase 5; historical, un-clipped predictions)
+
+- [Author's original six-panel image](pilot/all_models_metric_comparison.png) · [Exact replot from original console metrics](pilot/windows_original_metrics_replotted.png)
+- [Linux refit using original Windows sample resolution](pilot/windows_us_reproduction.png) · [10 individual model diagnostics](pilot/reproduced_models/README.md)
+- [Why the pilot and final metrics differ, numerical comparison, code](../pilot/README.md)
+
+## Final-run comparisons
 
 - [Validation model comparison (Macro-MAE)](validation_model_comparison.svg)
 - [Final-run comparison of all six metrics (PNG)](final_model_metrics_comparison.png) · [SVG](final_model_metrics_comparison.svg) · [reproduction script](../../plot_final_validation_metrics.py)
-- [Original pilot comparison of all six metrics](pilot/all_models_metric_comparison.png) · [pilot plotting code](../../phase5_compare_models.py). This image is the earlier pilot, not the final-run metrics. Use the final-run chart for the final report.
 - [Independent test metrics and bootstrap intervals](independent_test_metrics.svg)
 
 ## Temporal evaluation (Random Forest)
@@ -51,3 +56,4 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 - [Experiment notes and tables](../intensity_exploratory/README.md)
 
 [All reports and numerical results](../README.md)
+
