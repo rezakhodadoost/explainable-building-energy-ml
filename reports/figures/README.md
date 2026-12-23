@@ -7,6 +7,12 @@ All recorded research figures for the BDG2 study are gathered here. Existing fig
 - [Electricity consumption distribution (positive finite sample)](qa/fig_electricity_distribution.png)
 - [Building counts by primary use (metadata, all 1,636 buildings)](qa/fig_building_use.png)
 
+## All five model families — reproduced diagnostics
+
+- [15 validation figures grouped by model and protocol](validation_models/README.md)
+- [Reproduced metric tables and matching checks](../validation_diagnostics/README.md)
+- [Reproduction and diagnostic plotting script](../../phase_extra_all_model_diagnostics.py)
+
 ## Main comparisons
 
 - [Validation model comparison (Macro-MAE)](validation_model_comparison.svg)

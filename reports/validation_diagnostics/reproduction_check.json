@@ -1,0 +1,27 @@
+{
+  "sample_sha256": "6d2584d0d4e5518370b04cc65bfbca9b86432a1bba7cf5e560fbc66690d1a990",
+  "archived_sample_sha256": "6d2584d0d4e5518370b04cc65bfbca9b86432a1bba7cf5e560fbc66690d1a990",
+  "sample_identical": true,
+  "refitted_models": 15,
+  "all_primary_metrics_match": true,
+  "tolerance": {
+    "relative": 0.0001,
+    "absolute": 1e-05
+  },
+  "test_predictions_generated": false,
+  "comparison_metrics": [
+    "Macro_MAE",
+    "MAE",
+    "RMSE",
+    "R2",
+    "WAPE"
+  ],
+  "max_abs_differences": {
+    "Macro_MAE": 2.8421709430404014e-14,
+    "MAE": 4.263256414560601e-14,
+    "RMSE": 5.684341886080803e-14,
+    "R2": 1.6653345369377348e-16,
+    "WAPE": 2.8421709430404014e-14,
+    "MAPE_positive": 2.6193447411060333e-10
+  }
+}

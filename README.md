@@ -65,6 +65,7 @@ Run the final scripts from the repository root. They write generated files to ig
 | Model selection, test metrics and all subgroup diagnostics | [temporal](reports/temporal/) · [building](reports/building/) · [site](reports/site/) |
 | SHAP global and subgroup values, example contributions, PDP data | [temporal explainability](reports/temporal/) · [building explainability](reports/building/) |
 | All manuscript figures in one place | [Figure gallery](reports/figures/README.md) |
+| All five model families, reproduced validation diagnostics | [15 figures](reports/figures/validation_models/README.md) · [metrics and verification](reports/validation_diagnostics/README.md) |
 | Full validation/test tables and bootstrap CI | [Research outputs index](reports/README.md) |
 | Supplementary area-normalized target | [Exploratory results](reports/intensity_exploratory/README.md) |
 
